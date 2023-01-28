@@ -33,11 +33,13 @@ To install the database locally run the following command from the root fold whe
 We have to rename two files at the root of the project
 
 _.env
+
 _.dev.vars
 
 to 
 
 .env
+
 .dev.vars
 
 Both of these files are the same but for some reason, Cloudflare decided not to use the industry standard .env for their functions so we have to replicate it to get it working locally.  In production, we only have one set of environment variables.
