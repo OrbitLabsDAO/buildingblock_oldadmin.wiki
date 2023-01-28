@@ -14,7 +14,20 @@ then run  the following 2 commands
 
 `npm install `
 
-This will set up the BuildingBlock management portal local on your machine
+This will set up the BuildingBlock management portal local on your machine.
+
+## Wrangler
+
+The next thing you need to do is install Wrangler.  You can find the current documentation for this [here](https://developers.cloudflare.com/workers/wrangler/install-and-update/).
+
+# D1 database
+
+D1 is the Cloudflare database that we are using you can find out more information about it [here](https://developers.cloudflare.com/d1/).
+
+To install the database locally run the following command from the root fold where you cloned the management portal.
+
+`wrangler d1 execute DB --local  --file=./scripts/sql/schema.sql`
+
 
 
 ## Cloudflare
