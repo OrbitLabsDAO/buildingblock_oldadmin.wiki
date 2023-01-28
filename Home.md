@@ -14,7 +14,7 @@ It is open-source and will always be free to use. This means that it is highly s
 
 Currently, BuildingBlock is made up of three services but we have many more planned
 
-[Management Portal](Management Portal)
+[Management Portal](https://github.com/OrbitLabsDAO/buildingblocksreporting/wiki/Management-Portal)
 
 Crowdfund Portal
 
