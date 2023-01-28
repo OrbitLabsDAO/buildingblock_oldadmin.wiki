@@ -18,8 +18,7 @@ Currently, BuildingBlock is made up of three services but we have many more plan
 
 [Crowdfund portal](https://github.com/OrbitLabsDAO/buildingblocksreporting/wiki/Crowdfund-Portal)
 
-Payment Gateway
-
+[Payment Gateway](Payment Gateway)
 ## Third-party services
 
 We use a few third-party services. We chose these because they are the best in the field and offer a generous free tier. You can also disable the usage of any of these services.
