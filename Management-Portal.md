@@ -121,8 +121,7 @@ Once you have done this simply add it as a remote
 `git add .`
 
 `git commit -a -m 'first'`
-
-`git push <youroriginname> master
+`git push <youroriginname> master`
 
 
 
