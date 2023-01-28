@@ -30,7 +30,8 @@ To install the database locally run the following command from the root fold whe
 
 ## Create environment variables 
 
-We have to rename two files at the root of the project
+We have to rename two files at the root of the project. These files contain the following environment variables.
+
 
 _.env
 
@@ -97,22 +98,15 @@ run the command
 
 open a browser and go to the following [URL](http://localhost:8789/) and login in with following details
 
-test@orbitlabs.xyz
+`test@orbitlabs.xyz`
 
-test
+`test`
 
+You will see 2 properties, these are test properties so you can see the system running. Feel free to delete these if you want.
 
+# Production
 
-
-
-These files contain the following environment variables.
-
-
-
-
-
-
-
+Pushing the site to production.
 
 ## Cloudflare
 
