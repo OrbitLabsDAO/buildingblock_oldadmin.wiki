@@ -14,7 +14,7 @@ then run  the following 2 commands
 
 `npm install `
 
-This will set up the BuildingBlock management portal local on your machine.
+This will set up the BuildingBlock management portal locally on your machine.
 
 ## Wrangler
 
@@ -88,6 +88,20 @@ SECRET=974this is the stupid secret that no will ever be able to guess344342!
 SENDEREMAILNAME=
 
 SIGNUPEMAILTEMPLATEID=
+
+## Run it
+
+run the command
+
+`./build.sh
+
+open a browser and go to the following [URL](http://localhost:8789/) and login in with following details
+
+test@orbitlabs.xyz
+
+test
+
+
 
 
 
