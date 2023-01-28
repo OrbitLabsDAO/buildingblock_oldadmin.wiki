@@ -106,7 +106,26 @@ You will see 2 properties, these are test properties so you can see the system r
 
 # Production
 
-Pushing the site to production.
+Pushing the site to production requires a few more steps the first thing you have to do is push the project to your GitHub account.
+
+## Github
+
+If you do not have a GitHub account sign up for one [here](https://github.com/).
+
+create a new repository using this [guide](https://docs.github.com/en/get-started/quickstart/create-a-repo)
+
+Once you have done this simply add it as a remote
+
+`git remote add <youroriginname> <githuburl>`
+
+`git add .`
+
+`git commit -a -m 'first'`
+
+`git push <youroriginname> master
+
+
+
 
 ## Cloudflare
 
