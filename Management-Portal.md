@@ -4,14 +4,17 @@
 
 ## Clone
 
-clone BuildingBlocks onto your local machine.
+clone BuildingBlock management portal onto your local machine.
 
 git clone  https://github.com/OrbitLabsDAO/buildingblocksreporting.git 
 
 then run  the following 2 commands
 
 `npm install --save-dev @11ty/eleventy`
+
 `npm install `
+
+This will set up the BuildingBlock management portal local on your machine
 
 
 ## Cloudflare
