@@ -2,6 +2,23 @@
 
 # Installation
 
+
+## Github
+
+If you do not have a GitHub account sign up for one [here](https://github.com/).
+
+create a new repository using this [guide](https://docs.github.com/en/get-started/quickstart/create-a-repo)
+
+Once you have done this simply add it as a remote
+
+`git remote add <youroriginname> <githuburl>`
+
+`git add .`
+
+`git commit -a -m 'first'`
+
+`git push <youroriginname> master`
+
 ## Clone
 
 clone BuildingBlock management portal onto your local machine.
@@ -18,6 +35,9 @@ This will set up the BuildingBlock management portal locally on your machine.
 
 
 ## Cloudflare
+
+If you do not yet have a Cloudflare account please sign up by clicking on this [link](https://dash.cloudflare.com/sign-up?lang=en-US).
+
 
 click Pages from the menu on the left. 
 
@@ -41,11 +61,14 @@ The next thing you need to do is install Wrangler.  You can find the current doc
 
 ## D1 database
 
-If you do not yet have a Cloudflare account please sign up by clicking on this [link](https://dash.cloudflare.com/sign-up?lang=en-US).
 
 click on workers/d1 and create a new database as shown in the image below
 
 ![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/4eec15e1-0c5c-4675-5d51-f2b384180c00/public)
+
+now 
+
+![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/62dc6c22-bddd-402b-8144-53e491a38c00/public)
 
 
 D1 is the Cloudflare database that we are using you can find out more information about it [here](https://developers.cloudflare.com/d1/).
@@ -180,23 +203,11 @@ It comes with a full test suite that you can access by running the following com
 
 # Production
 
-Pushing the site to production requires a few more steps the first thing you have to do is push the project to your GitHub account.
+Pushing the site to production requires a few more steps the first thing you have to do is push the project to your GitHub account if you make any code changes is easy just push 
 
-## Github
+git push origin master and it will update it on cloudflare for you 
 
-If you do not have a GitHub account sign up for one [here](https://github.com/).
 
-create a new repository using this [guide](https://docs.github.com/en/get-started/quickstart/create-a-repo)
-
-Once you have done this simply add it as a remote
-
-`git remote add <youroriginname> <githuburl>`
-
-`git add .`
-
-`git commit -a -m 'first'`
-
-`git push <youroriginname> master`
 
 
 
