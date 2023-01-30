@@ -47,48 +47,92 @@ Both of these files are the same but for some reason, Cloudflare decided not to 
 
 ADMINURL=http://localhost:8789/
 
+The admin URL (the root)
+
 APIURL=http://localhost:8789/api/
+
+The API URL
 
 BEARERTOKEN=
 
+The JWT token to encode with
+
 BLOCKCHAINNETWORK=BNB
+
+The Chain to user
 
 BLOCKEXPLORER=https://testnet.bscscan.com/
 
+The chains block explorer
+
 CANCREATEACCOUNT=0
+
+Set if you want your users to be able to create accounts or from the admin
 
 CLOUDFLAREURL=
 
+The image upload URL.  Note this is paid service from Cloudflare more information can be found [here](https://www.cloudflare.com/products/cloudflare-images/) 
+
 COMPLEXPASSWORD=0
+
+Set if you want to enforce a complex password or now
 
 CROWDFUNDURL=http://localhost:8788/
 
+The main URL for the crowdfund URL
+
 CRYPTOSALT=fdsfhsjdfhsdufysdufyu8ewyfefwefe
 
+The salt for crypto contracts
+
 EMAILAPIURL=
+
+The email worker, you have to deploy this and it is found in the scripts/workers/email directory [here](https://github.com/OrbitLabsDAO/buildingblocksreporting/tree/master/scripts/workers/email)
 
 FACTORYCONTRACTABI=[{"inputs":[{"internalType":"string","name":"_name","type":"string"},{"internalType":"string","name":"_symbol","type":"string"},{"internalType":"uint256","name":"_amount","type":"uint256"},{"internalType":"bytes32","name":"_salt","type":"bytes32"}],"name":"deploy","outputs":[{"internalType":"address","name":"","type":"address"}],"stateMutability":"payable","type":"function"}]
 FACTORYCONTRACTADDRESS=0xbf86927f6ce7946608b3e64c91775e4845bc78dd
 
+this is not used yet it currently hard coded into the web3.js scripts
+
 FORGOTPASSWORDEMAILTEMPLATEID=
+
+the template ID for the forgot password
 
 NETWORK=testnet
 
+The network to use
+
 PAYMENTLINKTEMPLATEID=
+
+the template ID for the invoice
 
 PAYMEURL=http://localhost:8790/
 
+The URL for the payme application
+
 PAYMEUSERID=1
+
+Your payme user id (1 by default)
 
 PRODUCTNAME=Building Blocks
 
+Name of the product
+
 RPCURL=https://bsc-dataseed.binance.org
+
+the RPC URL for you chosen chain
 
 SECRET=974this is the stupid secret that no will ever be able to guess344342!
 
+secret used for hashing
+
 SENDEREMAILNAME=
 
+name that we will to send emails 
+
 SIGNUPEMAILTEMPLATEID=
+
+the template ID for signup
 
 ## Run it
 
