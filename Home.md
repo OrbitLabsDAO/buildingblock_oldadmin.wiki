@@ -2,7 +2,7 @@
 
 ## About
 
-BuildingBlock is a crypto-based property crowdfunding platform it is built on a Cloudflare pages and workers which is serverless architecture.
+BuildingBlock is a crypto-based property crowdfunding platform it is built on Cloudflare pages and workers which is serverless architecture.
 
 https://pages.cloudflare.com/
 
