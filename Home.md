@@ -25,7 +25,7 @@ We use a few third-party services. We chose these because they are the best in t
 
 [postmark](https://postmarkapp.com/) for emails
 
-[Cloudfalre](https://www.cloudflare.com/) for serverless hosting
+[Cloudflare](https://www.cloudflare.com/) for serverless hosting
 
 [Stripe](https://stripe.com/en-gb-th) for credit card processing.
 
