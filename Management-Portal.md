@@ -16,7 +16,7 @@ Once you have done this simply add it as a remote
 
 ## Clone
 
-clone BuildingBlock management portal onto your local machine.
+clone the BuildingBlock management portal onto your local machine.
 
 git clone  https://github.com/OrbitLabsDAO/buildingblocksreporting.git 
 
@@ -38,17 +38,17 @@ git push github master
 If you do not yet have a Cloudflare account please sign up by clicking on this [link](https://dash.cloudflare.com/sign-up?lang=en-US).
 
 
-click Pages from the menu on the left. 
+Click Pages from the menu on the left. 
 
 ![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/5c590986-f70c-46d5-7540-46cd284f0d00/public)
 
-Once you are there you can use the following [guide](https://developers.cloudflare.com/pages/get-started/) to connect you git and add the project you just pushed.
+Once you are there you can use the following [guide](https://developers.cloudflare.com/pages/get-started/) to connect your git and add the project you just pushed.
 
 Select 11.ty as the framework as shown in the image below
 
 ![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/77ae9dc2-d46a-4eb6-0480-85be2803b900/public)
 
-then add the ENV vars by going clicking on pages/buildingblocks/settings/enviorment variables and adding them as shown in the screen shot below
+then add the ENV vars by going clicking on pages/buildingblocks/settings/environment variables and adding them as shown in the screenshot below
 
 ![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/ebd4fd7d-6c9b-45ce-e993-63d7ec6c6600/public)
 
@@ -59,18 +59,22 @@ then add the ENV vars by going clicking on pages/buildingblocks/settings/enviorm
 The next thing you need to do is install Wrangler.  You can find the current documentation for this [here](https://developers.cloudflare.com/workers/wrangler/install-and-update/).
 
 ## D1 database
+D1 is the Cloudflare database that we are using you can find out more information about it [here](https://developers.cloudflare.com/d1/).
 
 
 click on workers/d1 and create a new database as shown in the image below
 
 ![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/4eec15e1-0c5c-4675-5d51-f2b384180c00/public)
 
-now 
+then we have to add it to add a D1 database binding called DB and point it to the D1 database you created as shown below 
 
 ![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/62dc6c22-bddd-402b-8144-53e491a38c00/public)
 
+The last thing we have to do is run the SQL file to create the tables
 
-D1 is the Cloudflare database that we are using you can find out more information about it [here](https://developers.cloudflare.com/d1/).
+wrangler d1 execute DB --local  --file=./scripts/sql/schema.sql
+sudo wrangler d1 execute DB --file=./scripts/sql/schema.sql
+
 
 
 ## Create environment variables 
@@ -104,7 +108,7 @@ The JWT token to encode with
 
 BLOCKCHAINNETWORK=BNB
 
-The Chain to user
+The Chain to the user
 
 BLOCKEXPLORER=https://testnet.bscscan.com/
 
@@ -137,11 +141,11 @@ The email worker, you have to deploy this and it is found in the scripts/workers
 FACTORYCONTRACTABI=[{"inputs":[{"internalType":"string","name":"_name","type":"string"},{"internalType":"string","name":"_symbol","type":"string"},{"internalType":"uint256","name":"_amount","type":"uint256"},{"internalType":"bytes32","name":"_salt","type":"bytes32"}],"name":"deploy","outputs":[{"internalType":"address","name":"","type":"address"}],"stateMutability":"payable","type":"function"}]
 FACTORYCONTRACTADDRESS=0xbf86927f6ce7946608b3e64c91775e4845bc78dd
 
-this is not used yet it currently hard coded into the web3.js scripts
+this is not used yet it currently hard-coded into the web3.js scripts
 
 FORGOTPASSWORDEMAILTEMPLATEID=
 
-the template ID for the forgot password
+the template ID for the forgotten password
 
 NETWORK=testnet
 
@@ -165,15 +169,15 @@ Name of the product
 
 RPCURL=https://bsc-dataseed.binance.org
 
-the RPC URL for you chosen chain
+the RPC URL for your chosen chain
 
-SECRET=974this is the stupid secret that no will ever be able to guess344342!
+SECRET=974this is the stupid secret that no one will ever be able to guess344342!
 
-secret used for hashing
+the secret used for hashing
 
 SENDEREMAILNAME=
 
-name that we will to send emails 
+name that we will send emails 
 
 SIGNUPEMAILTEMPLATEID=
 
@@ -185,7 +189,7 @@ run the command
 
 `./build.sh
 
-open a browser and go to the following [URL](http://localhost:8789/) and login in with following details
+open a browser and go to the following [URL](http://localhost:8789/) and login in with the following details
 
 `test@orbitlabs.xyz`
 
@@ -204,7 +208,7 @@ It comes with a full test suite that you can access by running the following com
 
 Pushing the site to production requires a few more steps the first thing you have to do is push the project to your GitHub account if you make any code changes is easy just push 
 
-git push origin master and it will update it on cloudflare for you 
+git push origin master and it will update it on Cloudflare for you 
 
 
 
