@@ -16,6 +16,25 @@ then run  the following 2 commands
 
 This will set up the BuildingBlock management portal locally on your machine.
 
+
+## Cloudflare
+
+click Pages from the menu on the left. 
+
+![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/5c590986-f70c-46d5-7540-46cd284f0d00/public)
+
+Once you are there you can use the following [guide](https://developers.cloudflare.com/pages/get-started/) to connect you git and add the project you just pushed.
+
+Select 11.ty as the framework as shown in the image below
+
+![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/77ae9dc2-d46a-4eb6-0480-85be2803b900/public)
+
+then add the ENV vars by going clicking on pages/buildingblocks/settings/enviorment variables and adding them as shown in the screen shot below
+
+![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/ebd4fd7d-6c9b-45ce-e993-63d7ec6c6600/public)
+
+
+
 ## Wrangler
 
 The next thing you need to do is install Wrangler.  You can find the current documentation for this [here](https://developers.cloudflare.com/workers/wrangler/install-and-update/).
@@ -180,23 +199,6 @@ Once you have done this simply add it as a remote
 `git push <youroriginname> master`
 
 
-
-
-## Cloudflare
-
-click Pages from the menu on the left. 
-
-![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/5c590986-f70c-46d5-7540-46cd284f0d00/public)
-
-Once you are there you can use the following [guide](https://developers.cloudflare.com/pages/get-started/) to connect you git and add the project you just pushed.
-
-Select 11.ty as the framework as shown in the image below
-
-![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/77ae9dc2-d46a-4eb6-0480-85be2803b900/public)
-
-then add the ENV vars by going clicking on pages/buildingblocks/settings/enviorment variables and adding them as shown in the screen shot below
-
-![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/ebd4fd7d-6c9b-45ce-e993-63d7ec6c6600/public)
 
 
 
