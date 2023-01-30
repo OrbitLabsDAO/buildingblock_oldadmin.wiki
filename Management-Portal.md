@@ -186,5 +186,15 @@ Once you have signed up click Pages from the menu on the left.
 
 ![](https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/5c590986-f70c-46d5-7540-46cd284f0d00/public)
 
+Once you are there you can use the following [guide](https://developers.cloudflare.com/pages/get-started/) to connect you git and add the project you just pushed.
+
+Select 11.ty as the framework as shown in the image below
+
+https://imagedelivery.net/9dYZtR12J2uzlEZe4Joa5w/77ae9dc2-d46a-4eb6-0480-85be2803b900/public
+
+
+
+
+
 
 
