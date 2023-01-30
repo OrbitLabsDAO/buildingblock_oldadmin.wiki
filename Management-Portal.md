@@ -13,11 +13,6 @@ Once you have done this simply add it as a remote
 
 `git remote add <youroriginname> <githuburl>`
 
-`git add .`
-
-`git commit -a -m 'first'`
-
-`git push <youroriginname> master`
 
 ## Clone
 
@@ -32,6 +27,10 @@ then run  the following 2 commands
 `npm install `
 
 This will set up the BuildingBlock management portal locally on your machine.
+
+finally push it to the repo you set up earlier
+
+git push github master
 
 
 ## Cloudflare
