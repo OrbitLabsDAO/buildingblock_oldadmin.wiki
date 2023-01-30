@@ -148,6 +148,13 @@ open a browser and go to the following [URL](http://localhost:8789/) and login i
 
 You will see 2 properties, these are test properties so you can see the system running. Feel free to delete these if you want.
 
+## cypress testing
+
+It comes with a full test suite that you can access by running the following command 
+
+`./build.sh cypress`
+
+
 # Production
 
 Pushing the site to production requires a few more steps the first thing you have to do is push the project to your GitHub account.
